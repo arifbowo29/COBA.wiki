@@ -1,4 +1,3 @@
-Welcome to the COBA wiki!
 #include <iostream>
 
 int main() {
